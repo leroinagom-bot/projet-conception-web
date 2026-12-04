@@ -1,0 +1,9 @@
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Journaux
+*.log
+
+# Dépendances
+node_modules/
